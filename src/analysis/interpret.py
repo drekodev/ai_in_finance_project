@@ -4,12 +4,13 @@
   jours du groupe sont mélangés) et part des variables retenues (coefficient non nul).
 Un seul ajustement par modèle, sur les jours qui précèdent le test ; les contributions SHAP sont calculées sur les jours
 de test (lecture descriptive, après l'évaluation finale : aucun choix n'en dépend).
-Usage : python src/interpret.py <marché> <fin_test> <modèle_lear> <modèle_gbm>"""
+Usage : python src/analysis/interpret.py <marché> <fin_test> <modèle_lear> <modèle_gbm>"""
 import os
 import sys
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LassoLarsIC
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 import epf
 from evaluate import ROOT
 
@@ -120,7 +121,7 @@ def crisis_gas(at='2022-07-01', horizon=91):
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'crise':   # python src/interpret.py crise [date]
+    if sys.argv[1] == 'crise':   # python src/analysis/interpret.py crise [date]
         crisis_gas(*sys.argv[2:3])
-    else:                        # python src/interpret.py <marché> <fin_test> <modèle_lear> <modèle_gbm>
+    else:                        # python src/analysis/interpret.py <marché> <fin_test> <modèle_lear> <modèle_gbm>
         main(*sys.argv[1:5])

@@ -86,7 +86,7 @@ Le tableau indique pour chaque groupe le dernier jour dont la donnée est connue
 | `fc_neighbors2`, `flowbased` | Prévisions d'autres voisins et domaine flow-based de JAO | Numérique | J |
 | `tso_err`, `agsi`, `reserves`, `eua_auction`, `tempo`, `school` | Erreurs des prévisions, stocks de gaz, prix des réserves, enchère de CO2, jours Tempo et vacances | Numérique ou binaire | Entre J-3 et J selon la source |
 
-Le script `python src/check_timing.py` vérifie automatiquement qu'aucune donnée publiée après l'enchère n'est utilisée.
+Le script `python src/data_collection/check_timing.py` vérifie automatiquement qu'aucune donnée publiée après l'enchère n'est utilisée.
 
 ## Target Variable
 
@@ -210,17 +210,20 @@ Le notebook `selected_approach/approche_retenue.ipynb` détaille ces résultats,
 ├── notebooks/exploration.ipynb                 exploration des données
 ├── selected_approach/approche_retenue.ipynb    approche retenue avec le protocole, les résultats, la robustesse et l'interprétation
 ├── src/
-│   ├── download_*.py, build_all.py, build_entsoe.py   téléchargement et construction des données
-│   ├── check_timing.py        vérifie qu'aucune donnée publiée après l'enchère n'est utilisée
-│   ├── epf.py                 variables, modèles (LEAR, MLP, LightGBM, forêt) et calcul des prévisions
-│   ├── protocol.py            validation, test, naïfs, combinaisons, métriques et évaluation finale
-│   ├── evaluate.py, evaluate_recent.py   reproduction de l'article pour les parties 1 et 2
-│   ├── eda.py                 figures et tableaux d'exploration
-│   ├── interpret.py           importance par groupe, par permutation pour le LEAR et par SHAP pour LightGBM
-│   ├── diagnostics.py         correction de Holm et biais de sélection
-│   ├── figures.py, figures_slides.py   figures des résultats et de la présentation
-│   ├── build_presentation.js  génération de la présentation
-│   └── modal_run.py           même calcul sur des machines distantes avec Modal, de façon optionnelle
+│   ├── data_collection/       téléchargement, construction et contrôle des données
+│   │   ├── download_*.py, build_all.py, build_entsoe.py   téléchargement et construction des données
+│   │   └── check_timing.py    vérifie qu'aucune donnée publiée après l'enchère n'est utilisée
+│   ├── modeling/              modèles, prévisions et évaluation
+│   │   ├── epf.py             variables, modèles (LEAR, MLP, LightGBM, forêt) et calcul des prévisions
+│   │   ├── protocol.py        validation, test, naïfs, combinaisons, métriques et évaluation finale
+│   │   ├── evaluate.py, evaluate_recent.py   reproduction de l'article pour les parties 1 et 2
+│   │   └── modal_run.py       même calcul sur des machines distantes avec Modal, de façon optionnelle
+│   └── analysis/              exploration, interprétation, figures et présentation
+│       ├── eda.py             figures et tableaux d'exploration
+│       ├── interpret.py       importance par groupe, par permutation pour le LEAR et par SHAP pour LightGBM
+│       ├── diagnostics.py     correction de Holm et biais de sélection
+│       ├── figures.py, figures_slides.py   figures des résultats et de la présentation
+│       └── build_presentation.js   génération de la présentation
 └── docs/Presentation_prevision_prix_electricite.pptx   présentation finale
 ```
 
@@ -230,7 +233,7 @@ Le notebook `selected_approach/approche_retenue.ipynb` détaille ces résultats,
 - Le dossier `results/protocol/` contient les résultats de l'approche retenue. On y trouve les choix figés (`choices_<marché>_<fin>.json`), les comparaisons de validation (`val_*.csv`) et les résultats du test (`test_*.csv`).
   Le dossier `results/interpret/` contient les importances des variables, et les fichiers `results/eda_*.csv` contiennent les tableaux d'exploration.
   Les fichiers `results/metrics*.csv`, `results/naives.csv` et `results/dm_tests*.csv` contiennent les résultats de la reproduction de l'article, dans les parties 1 et 2.
-  Les fichiers de prévisions, qui pèsent environ 800 Mo, ne sont pas versionnés. Ils se recalculent avec `src/epf.py`.
+  Les fichiers de prévisions, qui pèsent environ 800 Mo, ne sont pas versionnés. Ils se recalculent avec `src/modeling/epf.py`.
 - Le dossier `forecasts_paper/` contient les prévisions publiées avec l'article de référence, qui servent à le reproduire dans les parties 1 et 2.
 
 ---
@@ -245,25 +248,23 @@ Nous avons utilisé Python 3.14, et les versions exactes des bibliothèques figu
 
 **Pour relire les résultats rapidement**, il suffit d'ouvrir les deux notebooks, qui lisent les dossiers `data/`, `results/` et `figures/`.
 
-**Pour tout recalculer**, il faut compter des dizaines d'heures sur 8 cœurs. Les étapes sont les suivantes. Les deux premières commandes sont données pour l'Allemagne et quelques modèles, et il faut les répéter pour chaque marché, chaque période et chaque modèle.
-
 ```bash
-python src/epf.py protocol DE_recent 2026-10-29 val lear,lear+all
-python src/protocol.py select DE_recent 2026-10-29
-python src/protocol.py test DE_recent 2026-10-29 DE_recent 2023-06-30 FR_recent 2026-10-29 FR_recent 2023-06-30
-python src/protocol.py battery
-python src/check_timing.py
-python src/diagnostics.py
-python src/eda.py
-python src/figures.py val
-python src/figures.py test
-python src/figures.py interpret
+python src/modeling/epf.py protocol DE_recent 2026-10-29 val lear,lear+all
+python src/modeling/protocol.py select DE_recent 2026-10-29
+python src/modeling/protocol.py test DE_recent 2026-10-29 DE_recent 2023-06-30 FR_recent 2026-10-29 FR_recent 2023-06-30
+python src/modeling/protocol.py battery
+python src/data_collection/check_timing.py
+python src/analysis/diagnostics.py
+python src/analysis/eda.py
+python src/analysis/figures.py val
+python src/analysis/figures.py test
+python src/analysis/figures.py interpret
 ```
 
-Le script `python src/interpret.py <marché> <fin> <modèle_lear> <modèle_gbm>` calcule les importances des variables avant la dernière commande.
+Le script `python src/analysis/interpret.py <marché> <fin> <modèle_lear> <modèle_gbm>` calcule les importances des variables avant la dernière commande.
 
-La commande `python src/protocol.py todo <marché> <fin> <val2|test>` indique les modèles qui restent à calculer pour une période.
+La commande `python src/modeling/protocol.py todo <marché> <fin> <val2|test>` indique les modèles qui restent à calculer pour une période.
 Les données utilisées par les modèles sont déjà dans le dossier `data/`, donc il n'est pas nécessaire de les télécharger.
-Seules les données brutes (environ 6,6 Go) ne sont pas dans le dépôt. Pour tout reconstruire depuis zéro, il faut les retélécharger avec `src/download_all.py`, puis reconstruire les fichiers de `data/` avec `src/build_all.py`.
+Seules les données brutes (environ 6,6 Go) ne sont pas dans le dépôt. Pour tout reconstruire depuis zéro, il faut les retélécharger avec `src/data_collection/download_all.py`, puis reconstruire les fichiers de `data/` avec `src/data_collection/build_all.py`.
 Les scripts ENTSO-E et AGSI demandent une clé personnelle. Il faut placer la clé ENTSO-E dans `transparency_key.txt` à la racine, ou dans la variable `ENTSOE_KEY`, et la clé AGSI dans `agsi_key.txt` à la racine.
 Le `.gitignore` exclut ces fichiers du dépôt.

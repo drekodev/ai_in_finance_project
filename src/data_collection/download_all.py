@@ -7,7 +7,7 @@
    contrats à terme.
 Chaque réponse est mise en cache dans data/raw/ec/ (reprise possible), une requête toutes les 4 s.
 L'API accepte toute la période en une requête (vérifié : résultats identiques aux requêtes annuelles).
-Usage : python src/download_all.py [api|charts]  (sans argument : les deux)"""
+Usage : python src/data_collection/download_all.py [api|charts]  (sans argument : les deux)"""
 import os
 import re
 import sys

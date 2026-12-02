@@ -3,7 +3,7 @@
 - res_test_mae.png : MAE de test des principaux modèles en période récente, naïfs compris ;
 - res_prevision_semaine.png : prix réels et prévus sur une semaine du test ;
 - res_importance.png : importance par groupe (LEAR et LightGBM, results/interpret/).
-Usage : python src/figures.py [val|test|interpret]"""
+Usage : python src/analysis/figures.py [val|test|interpret]"""
 import os
 import sys
 import json
@@ -12,6 +12,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 from evaluate import ROOT
 import eda   # même style graphique
 

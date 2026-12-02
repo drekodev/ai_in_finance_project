@@ -8,7 +8,7 @@
 - rivers : débits moyens journaliers (Hub'Eau, Schapi, sans clé) près des centrales nucléaires et sur le Rhin
            -> data/other/rivers.csv (journalier, m3/s)
 Cache brut : data/raw/other/<source>/ (une requête n'est jamais refaite).
-Usage : python -u src/download_other.py [imrp] [school] [agsi] [rivers]   (sans argument : tout)"""
+Usage : python -u src/data_collection/download_other.py [imrp] [school] [agsi] [rivers]   (sans argument : tout)"""
 import glob
 import json
 import os
@@ -17,7 +17,7 @@ import time
 import requests
 import pandas as pd
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 RAW = os.path.join(ROOT, 'data', 'raw', 'other')
 OUT = os.path.join(ROOT, 'data', 'other')
 START, END = '2017-12-01', '2026-11-01'

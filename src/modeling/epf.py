@@ -1,6 +1,6 @@
 """Reproduction du benchmark epftoolbox (Lago et al., 2021) + modèles d'amélioration.
 
-Usage : python src/epf.py <modele> <marche> [fin_test]   modele in {lear, learx, lgbm, dnn, lear+<groupes>, dnn+<groupes>}
+Usage : python src/modeling/epf.py <modele> <marche> [fin_test]   modele in {lear, learx, lgbm, dnn, lear+<groupes>, dnn+<groupes>}
 (groupes séparés par '+', voir GROUPS ; 'fuels' = ttf+krbn, 'all' = ttf+krbn+neighbors)
 <marche> = NP, PJM, FR, BE, DE (epftoolbox) ou DE_recent, FR_recent (energy-charts) ;
 fin_test (AAAA-MM-JJ, optionnel) : dernier jour de la période de test (les données postérieures sont ignorées).
@@ -14,7 +14,7 @@ from joblib import Parallel, delayed
 from scipy.stats import median_abs_deviation
 from sklearn.linear_model import LassoLarsIC, Lasso
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 TEST_DAYS = 728            # 104 semaines, comme dans epftoolbox
 VAL_DAYS = 364             # validation : les 364 jours qui précèdent le test (partie 3)
 CLIPS = {'c0.5': 0.5, 'c1': 1.0, 'c2': 2.0, 'cinf': np.inf}   # marges candidates du garde-fou, choisies en validation
@@ -195,7 +195,7 @@ GROUPS = {
 CORE_NEIGHBORS = {'DE': ['AT', 'BE', 'CZ', 'FR', 'NL', 'PL'], 'FR': ['BE', 'DE']}   # frontières physiques dans la région Core
 OUTAGE_NEIGHBORS = {'DE': ['BE', 'CH', 'NL'], 'FR': ['BE', 'CH', 'ES']}
 FC_NEIGHBORS = {'DE': ['fr', 'nl', 'be'], 'FR': ['de', 'be', 'es']}
-FC_EXTRA = {'DE': ['AT', 'CH', 'PL', 'CZ', 'DK1'], 'FR': ['CH', 'ITN']}   # voisins supplémentaires (ENTSO-E, src/download_entsoe.py)
+FC_EXTRA = {'DE': ['AT', 'CH', 'PL', 'CZ', 'DK1'], 'FR': ['CH', 'ITN']}   # voisins supplémentaires (ENTSO-E, src/data_collection/download_entsoe.py)
 ALIASES = {'fuels': ['ttf', 'krbn'], 'all': ['ttf', 'krbn', 'neighbors']}
 START_RECENT = '2018-10-01'   # début de la zone DE-LU : même historique pour tous les marchés récents
 
@@ -324,7 +324,7 @@ def additional(df, days, idx, which, market='DE_recent'):
                 blocks += _hourly_lag(_forecasts(cc), df, idx, 0)
         elif g == 'split_res':
             blocks += _hourly_lag(_forecasts(market[:2].lower())[['wind']], df, idx, 0)
-        elif g == 'outages':   # déjà calculé « tel que connu en J-1 à 10h UTC » (src/build_entsoe.py) : valeur du jour J
+        elif g == 'outages':   # déjà calculé « tel que connu en J-1 à 10h UTC » (src/data_collection/build_entsoe.py) : valeur du jour J
             o = _csv(f'entsoe/outages_gen_{market[:2]}.csv')
             if market.startswith('DE'):
                 o = o.assign(fr_nuclear=_csv('entsoe/outages_gen_FR.csv')['nuclear'])
@@ -579,7 +579,7 @@ def run_protocol(market, models, part):
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'protocol':   # python src/epf.py protocol <marché> <fin_test> <val|test> <modèle1,modèle2,...>
+    if sys.argv[1] == 'protocol':   # python src/modeling/epf.py protocol <marché> <fin_test> <val|test> <modèle1,modèle2,...>
         END = sys.argv[3]
         run_protocol(sys.argv[2], sys.argv[5].split(','), sys.argv[4])
         sys.exit()

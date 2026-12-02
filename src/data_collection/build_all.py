@@ -6,7 +6,7 @@ Sorties dans data/ec/ :
 - spot_<cc>.csv : séries des graphiques « prix spot » (dont intraday ID1/ID3/moyenne, CO2, gaz) quand elles existent
 - available_<cc>.csv (journalier) : puissance disponible / indisponible / installée par filière
 - filling_level.csv (journalier), futures_<cc>.csv (journalier), installed_<cc>.csv (mensuel)
-Usage : python src/build_all.py"""
+Usage : python src/data_collection/build_all.py"""
 import os
 import re
 import json

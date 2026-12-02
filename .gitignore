@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Données brutes téléchargées (environ 6,6 Go) : se reconstruisent avec src/download_all.py puis src/build_all.py
+# Données brutes téléchargées (environ 6,6 Go) : se reconstruisent avec src/data_collection/download_all.py puis src/data_collection/build_all.py
 data/raw/
 # Séries energy-charts : seules celles utilisées par les modèles sont versionnées
 data/ec/*
@@ -18,7 +18,7 @@ data/ec/*
 !data/ec/country_de.csv
 !data/ec/country_es.csv
 
-# Fichiers de prévisions (environ 800 Mo) : se recalculent avec src/epf.py ; les métriques et tableaux restent versionnés
+# Fichiers de prévisions (environ 800 Mo) : se recalculent avec src/modeling/epf.py ; les métriques et tableaux restent versionnés
 results/BE_*.csv
 results/DE_*.csv
 results/FR_*.csv

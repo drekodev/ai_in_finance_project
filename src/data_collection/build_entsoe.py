@@ -6,7 +6,7 @@ pas encore publiée compte pour 0.
 - data/entsoe/outages_tx_<zone>.csv  : nombre d'indisponibilités de lignes actives en J (en jours-annonces) par frontière
 Contrôle : mêmes séries calculées avec la dernière version connue aujourd'hui (_final), pour mesurer ce qu'on aurait perdu
 ou gagné à tort en utilisant les données révisées.
-Usage : python src/build_entsoe.py [DE FR]"""
+Usage : python src/data_collection/build_entsoe.py [DE FR]"""
 import os
 import sys
 import pickle

@@ -1,7 +1,8 @@
 """Figures de la présentation (figures/slides/*.png), dans un style commun au deck.
 Relit uniquement des résultats déjà calculés (données, results/protocol, results/interpret) : aucun calcul lourd.
-Usage : python src/figures_slides.py"""
+Usage : python src/analysis/figures_slides.py"""
 import os
+import sys
 import json
 import numpy as np
 import pandas as pd
@@ -10,6 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 import matplotlib.ticker
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 import epf
 from evaluate import ROOT
 from figures import NAMES, SHORT

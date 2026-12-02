@@ -1,9 +1,9 @@
 """Protocole strict validation / test sur données récentes (partie 3).
 Validation = les 364 jours qui précèdent le test : elle sert à TOUS les choix (marge du garde-fou, données retenues,
 LEAR final, DNN et fenêtre de la combinaison). Test = 728 jours, calculé seulement pour les modèles retenus.
-Usage : python src/protocol.py select <marché> <fin_test>      -> tableaux de validation + results/protocol/choices_<marché>_<fin>.json
-        python src/protocol.py test <marché> <fin_test> [...]  -> results/protocol/test_metrics.csv
-Prévisions : results/protocol/<marché>_<fin>_<modèle>_<val|test>.csv (python src/epf.py protocol ...). Pour le test, les
+Usage : python src/modeling/protocol.py select <marché> <fin_test>      -> tableaux de validation + results/protocol/choices_<marché>_<fin>.json
+        python src/modeling/protocol.py test <marché> <fin_test> [...]  -> results/protocol/test_metrics.csv
+Prévisions : results/protocol/<marché>_<fin>_<modèle>_<val|test>.csv (python src/modeling/epf.py protocol ...). Pour le test, les
 fichiers de la partie 2 (results/<marché>_<fin>_<modèle>.csv = marge 1, results/unclipped/ = sans garde-fou) sont réutilisés."""
 import os
 import sys
@@ -332,7 +332,7 @@ if __name__ == '__main__':
     pd.set_option('display.width', 250)
     if sys.argv[1] == 'select':
         select(sys.argv[2], sys.argv[3])
-    elif sys.argv[1] == 'battery':   # python src/protocol.py battery -> batterie de 4 heures, test récent, en % du gain parfait
+    elif sys.argv[1] == 'battery':   # python src/modeling/protocol.py battery -> batterie de 4 heures, test récent, en % du gain parfait
         rows = []
         for m in ('DE_recent', 'FR_recent'):
             rt, roles = test(m, '2026-10-29')[1:]
@@ -342,7 +342,7 @@ if __name__ == '__main__':
         res = pd.DataFrame(rows)
         res.to_csv(os.path.join(OUT, 'test_batterie_4h.csv'), index=False)
         print(res.round(1).to_string())
-    elif sys.argv[1] == 'todo':   # python src/protocol.py todo <marché> <fin> <val2|test> -> liste séparée par des virgules
+    elif sys.argv[1] == 'todo':   # python src/modeling/protocol.py todo <marché> <fin> <val2|test> -> liste séparée par des virgules
         print(','.join(todo(*sys.argv[2:5])))
     else:
         a = sys.argv[2:]

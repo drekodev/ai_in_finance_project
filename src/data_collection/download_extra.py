@@ -4,7 +4,7 @@
 - flux transfrontaliers de l'Allemagne (energy-charts.info, CC BY 4.0) -> data/flows_DE_recent.csv (horaire UTC, GW) :
   cbet_<pays> = échanges commerciaux programmés, cbpf_<pays> = flux physiques ; 'sum' = solde total
 - charbon API2 Rotterdam (MTF=F) et pétrole Brent (BZ=F) via Yahoo Finance -> data/fuels_extra.csv (journalier)
-Usage : python src/download_extra.py neighbors|fuels|flows|fuels_extra"""
+Usage : python src/data_collection/download_extra.py neighbors|fuels|flows|fuels_extra"""
 import os
 import sys
 import pandas as pd

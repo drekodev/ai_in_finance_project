@@ -3,8 +3,8 @@
 - indisponibilités des centrales (>= 100 MW, prévues et fortuites, document A80), avec TOUTES leurs versions
   -> data/raw/entsoe/versions_gen_<zone>.pkl
 - indisponibilités des lignes entre zones (document A78), avec toutes leurs versions -> data/raw/entsoe/versions_tx_<zone>.pkl
-Les variables « telles que connues en J-1 à 10h UTC » sont construites ensuite par src/build_entsoe.py.
-Usage : python src/download_entsoe.py forecasts|gen|tx [zone ...]
+Les variables « telles que connues en J-1 à 10h UTC » sont construites ensuite par src/data_collection/build_entsoe.py.
+Usage : python src/data_collection/download_entsoe.py forecasts|gen|tx [zone ...]
 Cache des réponses brutes : data/raw/entsoe/http/ (une requête n'est jamais refaite)."""
 import collections
 import io
@@ -22,7 +22,7 @@ import threading
 import concurrent.futures as cf
 import requests
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 API = 'https://web-api.tp.entsoe.eu/api'
 RAW = os.path.join(ROOT, 'data', 'raw', 'entsoe')
 OUT = os.path.join(ROOT, 'data', 'entsoe')

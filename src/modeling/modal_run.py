@@ -1,6 +1,6 @@
 """Calcul distribué sur Modal : chaque jour du LEAR (et chaque semaine du DNN) est indépendant, on répartit les jours sur des conteneurs.
-Usage : modal run src/modal_run.py --market DE_recent --end 2023-06-30 --model lear+neighbors --windows 1092
-        modal run src/modal_run.py --market DE_recent --end 2023-06-30 --model lear,lear+all,dnn --days 1092 --out protocol
+Usage : modal run src/modeling/modal_run.py --market DE_recent --end 2023-06-30 --model lear+neighbors --windows 1092
+        modal run src/modeling/modal_run.py --market DE_recent --end 2023-06-30 --model lear,lear+all,dnn --days 1092 --out protocol
 --model : un ou plusieurs modèles séparés par des virgules (lear, lear+<groupes>, dnn, dnn+<groupes> ; voir epf.GROUPS).
 --days : nombre de derniers jours prévus (728 = test seul ; 1092 = 364 jours de validation + 728 de test).
 Résultat écrit localement dans results/[<out>/]<marché>_<fin>_<modèle>.csv (même format que epf.py). Pour le LEAR,
@@ -8,7 +8,7 @@ les colonnes <fenêtre>_c<marge> donnent la prévision avec chaque marge du gard
 import os
 import modal
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 CLIPS = {'c0.5': 0.5, 'c1': 1.0, 'c2': 2.0, 'cinf': float('inf')}   # marges candidates du garde-fou, choisies en validation
 image = (modal.Image.debian_slim(python_version='3.12')
          .pip_install('numpy', 'pandas', 'scipy', 'scikit-learn', 'joblib', 'lightgbm==4.7.0')
@@ -22,7 +22,7 @@ def _prepare(market, end, extra, n_days):
     import sys
     import warnings
     warnings.filterwarnings('ignore')
-    sys.path.insert(0, '/root/proj/src')
+    sys.path.insert(0, '/root/proj/src/modeling')
     import epf
     epf.END = end
     key = (market, end, extra, n_days)
@@ -65,7 +65,7 @@ def main(market: str, end: str, model: str = 'lear', windows: str = '56,84,1092,
     import sys
     import numpy as np
     import pandas as pd
-    sys.path.insert(0, os.path.join(ROOT, 'src'))
+    sys.path.insert(0, os.path.join(ROOT, 'src', 'modeling'))
     import epf
     epf.END = end
     ws = [int(w) for w in windows.split(',')]
@@ -113,7 +113,7 @@ def main_protocol(market, end, model, chunk_size, part):
     import sys
     import numpy as np
     import pandas as pd
-    sys.path.insert(0, os.path.join(ROOT, 'src'))
+    sys.path.insert(0, os.path.join(ROOT, 'src', 'modeling'))
     import epf
     epf.END = end
     n_days = epf.VAL_DAYS + epf.TEST_DAYS

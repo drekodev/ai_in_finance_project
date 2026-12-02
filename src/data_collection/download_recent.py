@@ -1,7 +1,7 @@
 """Télécharge des données récentes (2018 → aujourd'hui) depuis l'API publique energy-charts.info (Fraunhofer ISE,
 licence CC BY 4.0, sans clé) et les met au format epftoolbox : Price, Exog1 = prévision de charge J-1,
 Exog2 = prévision éolien + solaire J-1. Pas horaire en UTC (24 h par jour, pas de problème de changement d'heure).
-Usage : python src/download_recent.py DE|FR  ->  data/<marché>_recent.csv"""
+Usage : python src/data_collection/download_recent.py DE|FR  ->  data/<marché>_recent.csv"""
 import os
 import sys
 import json
@@ -9,7 +9,7 @@ import time
 import urllib.request
 import pandas as pd
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 API = 'https://api.energy-charts.info'
 ZONES = {'DE': ('DE-LU', 'de'), 'FR': ('FR', 'fr')}
 

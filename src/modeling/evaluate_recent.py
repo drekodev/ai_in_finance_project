@@ -1,5 +1,5 @@
 """Évaluation sur données récentes (energy-charts) : pas de prévisions publiées, donc DNN = notre MLP.
-Usage : python src/evaluate_recent.py <marché> <fin_test> [...]   ex. DE_recent 2023-06-30 DE_recent 2026-10-28
+Usage : python src/modeling/evaluate_recent.py <marché> <fin_test> [...]   ex. DE_recent 2023-06-30 DE_recent 2026-10-28
 Écrit results/metrics_recent.csv et results/dm_tests_recent.csv."""
 import os
 import sys

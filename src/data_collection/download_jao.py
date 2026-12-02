@@ -5,7 +5,7 @@ l'enchère de 12h (handbook JAO Core, § 5.5). Ce ne sont PAS les résultats de 
 - maxExchanges (Maxbex) : échange maximal possible entre deux zones, par heure et par sens -> data/jao/maxbex_core.csv
 Données disponibles depuis le lancement du flow-based Core (08/06/2022). Horaire UTC (moyenne horaire par précaution).
 Cache brut : data/raw/jao/[<endpoint>/]<jour>.json (une requête n'est jamais refaite).
-Usage : python src/download_jao.py [maxNetPos|maxExchanges]"""
+Usage : python src/data_collection/download_jao.py [maxNetPos|maxExchanges]"""
 import os
 import sys
 import json
@@ -13,7 +13,7 @@ import time
 import requests
 import pandas as pd
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 API = 'https://publicationtool.jao.eu/core/api/data/'
 OUTPUT = {'maxNetPos': 'maxnetpos_core.csv', 'maxExchanges': 'maxbex_core.csv'}
 EP = sys.argv[1] if len(sys.argv) > 1 else 'maxNetPos'

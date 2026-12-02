@@ -2,11 +2,13 @@
 - correction de Holm des p-values de Diebold-Mariano (nombreuses comparaisons par période) ;
 - biais de sélection : corrélation de rang validation / test, et écart entre le modèle choisi en validation et le meilleur au test.
 Sorties : results/protocol/test_pvalues_holm.csv, results/protocol/selection_bias.csv.
-Usage : python src/diagnostics.py"""
+Usage : python src/analysis/diagnostics.py"""
 import os
+import sys
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 from evaluate import ROOT
 
 OUT = os.path.join(ROOT, 'results', 'protocol')

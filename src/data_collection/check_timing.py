@@ -3,10 +3,12 @@ de Paris ; seuil retenu ici : J-1 à 10h UTC, plus strict, sauf prix suisse et e
 seuil (selon l'heure de publication de chaque source) sont remplacées par du bruit ; les variables du jour J, la cible
 d'apprentissage et la prévision LEAR doivent rester identiques au bit près.
 Vérifie aussi que l'apprentissage et les combinaisons n'utilisent que les jours jusqu'à J-2 (check_training).
-Usage : python src/check_timing.py [marché ...]   (par défaut DE_recent FR_recent)"""
+Usage : python src/data_collection/check_timing.py [marché ...]   (par défaut DE_recent FR_recent)"""
+import os
 import sys
 import numpy as np
 import pandas as pd
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 import epf
 
 PARIS = 'Europe/Paris'

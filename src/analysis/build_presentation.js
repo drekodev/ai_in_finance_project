@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 const pptxgen = require("pptxgenjs");
 
-const ROOT = path.resolve(__dirname, "..");   // npm install pptxgenjs, puis : node src/build_presentation.js
+const ROOT = path.resolve(__dirname, "..", "..");   // npm install pptxgenjs, puis : node src/analysis/build_presentation.js
 const FIG = path.join(ROOT, "figures", "slides");
 const OUTF = path.join(ROOT, "docs", "Presentation_prevision_prix_electricite.pptx");
 

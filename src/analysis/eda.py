@@ -1,12 +1,14 @@
 """Exploration des données (EDA) : distribution des prix, prix négatifs et pics, profils horaires, corrélations avec les
 variables exogènes, valeurs manquantes. Figures dans figures/eda_*.png, tableaux dans results/eda_*.csv.
-Usage : python src/eda.py"""
+Usage : python src/analysis/eda.py"""
 import os
+import sys
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'modeling'))   # epf, evaluate et protocol
 import epf
 from evaluate import ROOT
 

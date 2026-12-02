@@ -1,5 +1,4 @@
-"""Signaux publiés le matin de J-1, avant l'enchère day-ahead de 12h (voir docs/PISTES_DONNEES.md, priorité A,
-et docs/SIGNAUX_J-1.md pour les heures de publication vérifiées).
+"""Signaux publiés le matin de J-1, avant l'enchère day-ahead de 12h.
 - reserves : prix des réserves d'équilibrage achetées en J-1 (ou avant) pour le jour J, regelleistung.net, sans clé.
              FCR (enchère commune : prix allemand et français), aFRR et mFRR (Allemagne), tranches de 4 h en heure allemande
              -> data/other/reserves.csv (horaire UTC, EUR par MW et par heure de réserve)
@@ -8,7 +7,7 @@ et docs/SIGNAUX_J-1.md pour les heures de publication vérifiées).
 - tempo    : couleur Tempo de RTE (open data RTE, sans clé)
              -> data/other/tempo.csv (journalier, jour local, indicateurs blanc et rouge)
 Cache brut : data/raw/other/<source>/ (une requête n'est jamais refaite, sauf l'année EEX ou la saison Tempo en cours).
-Usage : python -u src/download_signals.py [tempo] [eua] [reserves]   (sans argument : tout)"""
+Usage : python -u src/data_collection/download_signals.py [tempo] [eua] [reserves]   (sans argument : tout)"""
 import io
 import json
 import os
@@ -20,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 import pandas as pd
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # racine du projet
 RAW = os.path.join(ROOT, 'data', 'raw', 'other')
 OUT = os.path.join(ROOT, 'data', 'other')
 TODAY = pd.Timestamp.today().normalize()
