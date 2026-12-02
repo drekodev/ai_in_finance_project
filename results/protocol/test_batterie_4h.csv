@@ -1,0 +1,85 @@
+market,cycles,role,pct_parfait
+DE_recent,1,Naïf J-1,89.04959576630823
+DE_recent,1,Naïf J-7,88.30277873175767
+DE_recent,1,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",89.43256634956697
+DE_recent,1,"Moyenne (J-1, J-7)",92.69150130790351
+DE_recent,1,Moyenne des 7 derniers jours,94.05496753302714
+DE_recent,1,"Médiane J-7, J-14, J-21, J-28",90.83183815470736
+DE_recent,1,J-7 + dérive du niveau (J-1 - J-8),88.26147614728005
+DE_recent,1,J-7 x évolution du gaz TTF,88.30659784511103
+DE_recent,1,Régression AR horaire (364 j),91.99350902718352
+DE_recent,1,LEAR de base,96.87991194559694
+DE_recent,1,LEAR + tout,96.82505140092168
+DE_recent,1,LEAR final,97.587630497287
+DE_recent,1,DNN de base,96.78797745415952
+DE_recent,1,Combinaison de base (DNN + LEAR),97.33076889459262
+DE_recent,1,Combinaison actuelle (DNN + LEAR + tout),97.47404735695527
+DE_recent,1,Combinaison finale (paire),97.748134493916
+DE_recent,1,Combinaison à trois,97.89544909329042
+DE_recent,1,Partenaire non linéaire de la paire finale,96.95474486495706
+DE_recent,1,DNN du trio,96.95474486495706
+DE_recent,1,Modèle d'arbres du trio,97.3703930489967
+DE_recent,1,Modèle final,97.89544909329042
+DE_recent,2,Naïf J-1,87.91451869611302
+DE_recent,2,Naïf J-7,89.79932720070707
+DE_recent,2,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",90.80913394580507
+DE_recent,2,"Moyenne (J-1, J-7)",92.65463660319445
+DE_recent,2,Moyenne des 7 derniers jours,92.80640800953387
+DE_recent,2,"Médiane J-7, J-14, J-21, J-28",92.28846797644086
+DE_recent,2,J-7 + dérive du niveau (J-1 - J-8),89.45437050021127
+DE_recent,2,J-7 x évolution du gaz TTF,89.79424035433655
+DE_recent,2,Régression AR horaire (364 j),91.62202716064422
+DE_recent,2,LEAR de base,96.45291869657022
+DE_recent,2,LEAR + tout,96.4223097496399
+DE_recent,2,LEAR final,97.1268452471955
+DE_recent,2,DNN de base,95.9618963971826
+DE_recent,2,Combinaison de base (DNN + LEAR),96.95761480567378
+DE_recent,2,Combinaison actuelle (DNN + LEAR + tout),97.03672469221038
+DE_recent,2,Combinaison finale (paire),97.26390701160767
+DE_recent,2,Combinaison à trois,97.46534759909521
+DE_recent,2,Partenaire non linéaire de la paire finale,96.24195158917473
+DE_recent,2,DNN du trio,96.24195158917473
+DE_recent,2,Modèle d'arbres du trio,96.92076378542339
+DE_recent,2,Modèle final,97.46534759909521
+FR_recent,1,Naïf J-1,85.58206431105376
+FR_recent,1,Naïf J-7,85.6208587713595
+FR_recent,1,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",87.05816925204921
+FR_recent,1,"Moyenne (J-1, J-7)",89.90486774340236
+FR_recent,1,Moyenne des 7 derniers jours,90.80727273944649
+FR_recent,1,"Médiane J-7, J-14, J-21, J-28",88.20835514828241
+FR_recent,1,J-7 + dérive du niveau (J-1 - J-8),85.59789679535226
+FR_recent,1,J-7 x évolution du gaz TTF,85.6208587713595
+FR_recent,1,Régression AR horaire (364 j),89.5891395929458
+FR_recent,1,LEAR de base,92.85662072304403
+FR_recent,1,LEAR + tout,92.93964631103997
+FR_recent,1,LEAR final,93.75923187414516
+FR_recent,1,DNN de base,92.60861137168034
+FR_recent,1,Combinaison de base (DNN + LEAR),93.5595673401858
+FR_recent,1,Combinaison actuelle (DNN + LEAR + tout),93.60043634779369
+FR_recent,1,Combinaison finale (paire),94.25292651472688
+FR_recent,1,Combinaison à trois,94.9065535595751
+FR_recent,1,Partenaire non linéaire de la paire finale,92.417755708859
+FR_recent,1,DNN du trio,92.417755708859
+FR_recent,1,Modèle d'arbres du trio,94.60844516812888
+FR_recent,1,Modèle final,94.9065535595751
+FR_recent,2,Naïf J-1,84.64728308449652
+FR_recent,2,Naïf J-7,86.3859542127437
+FR_recent,2,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",87.47665463370491
+FR_recent,2,"Moyenne (J-1, J-7)",89.95561290271161
+FR_recent,2,Moyenne des 7 derniers jours,90.93554686795125
+FR_recent,2,"Médiane J-7, J-14, J-21, J-28",88.85560334762057
+FR_recent,2,J-7 + dérive du niveau (J-1 - J-8),86.24120761344517
+FR_recent,2,J-7 x évolution du gaz TTF,86.38697249349687
+FR_recent,2,Régression AR horaire (364 j),89.68385396303992
+FR_recent,2,LEAR de base,91.99302635785564
+FR_recent,2,LEAR + tout,92.18470297136592
+FR_recent,2,LEAR final,93.35740188552235
+FR_recent,2,DNN de base,91.73752182040953
+FR_recent,2,Combinaison de base (DNN + LEAR),93.28474669245594
+FR_recent,2,Combinaison actuelle (DNN + LEAR + tout),93.23022780694684
+FR_recent,2,Combinaison finale (paire),93.87124291020469
+FR_recent,2,Combinaison à trois,94.48704781287223
+FR_recent,2,Partenaire non linéaire de la paire finale,91.97374496296636
+FR_recent,2,DNN du trio,91.97374496296636
+FR_recent,2,Modèle d'arbres du trio,94.05799091088534
+FR_recent,2,Modèle final,94.48704781287223

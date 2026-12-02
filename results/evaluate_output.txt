@@ -1,0 +1,56 @@
+market                       BE     DE     FR     NP    PJM
+model                                                      
+Combo DNN+LEAR            5.840  3.330  3.785  1.631  2.787
+Combo DNN+LEAR+LGBM       5.875  3.483  3.861  1.766  2.784
+Combo adaptatif DNN+LEAR  5.836  3.325  3.783  1.626  2.781
+DNN (article)             5.870  3.413  3.866  1.683  2.862
+LEAR (article)            6.140  3.609  3.980  1.738  3.013
+LEAR (nous)                 NaN  3.691    NaN    NaN    NaN
+LEAR-X voisin (nous)        inf    NaN  4.236    NaN    NaN
+LightGBM (nous)           6.431  4.245  4.477  2.348  3.044
+Naive                     8.203  8.040  5.958  3.165  4.846
+market                        BE      DE      FR      NP     PJM
+model                                                           
+Combo DNN+LEAR            28.807  58.582  36.462  48.461  42.493
+Combo DNN+LEAR+LGBM       28.383  56.679  35.194  44.190  42.539
+Combo adaptatif DNN+LEAR  28.854  58.643  36.500  48.635  42.610
+DNN (article)             28.442  57.544  35.112  46.810  40.935
+LEAR (article)            25.148  55.111  33.199  45.090  37.822
+LEAR (nous)                  NaN  54.088     NaN     NaN     NaN
+LEAR-X voisin (nous)        -inf     NaN  28.902     NaN     NaN
+LightGBM (nous)           21.605  47.204  24.846  25.797  37.183
+Naive                      0.000   0.000   0.000   0.000   0.000
+   market                     model  p_better_than_DNN  p_DNN_better
+0      NP                     Naive             1.0000        0.0000
+1      NP            LEAR (article)             0.9859        0.0141
+2      NP           LightGBM (nous)             1.0000        0.0000
+3      NP            Combo DNN+LEAR             0.0001        0.9999
+4      NP  Combo adaptatif DNN+LEAR             0.0000        1.0000
+5      NP       Combo DNN+LEAR+LGBM             1.0000        0.0000
+6     PJM                     Naive             1.0000        0.0000
+7     PJM            LEAR (article)             0.9998        0.0002
+8     PJM           LightGBM (nous)             1.0000        0.0000
+9     PJM            Combo DNN+LEAR             0.0116        0.9884
+10    PJM  Combo adaptatif DNN+LEAR             0.0058        0.9942
+11    PJM       Combo DNN+LEAR+LGBM             0.0120        0.9880
+12     FR                     Naive             1.0000        0.0000
+13     FR            LEAR (article)             0.9802        0.0198
+14     FR      LEAR-X voisin (nous)             1.0000        0.0000
+15     FR           LightGBM (nous)             1.0000        0.0000
+16     FR            Combo DNN+LEAR             0.0031        0.9969
+17     FR  Combo adaptatif DNN+LEAR             0.0027        0.9973
+18     FR       Combo DNN+LEAR+LGBM             0.4333        0.5667
+19     BE                     Naive             1.0000        0.0000
+20     BE            LEAR (article)             1.0000        0.0000
+21     BE      LEAR-X voisin (nous)                NaN           NaN
+22     BE           LightGBM (nous)             1.0000        0.0000
+23     BE            Combo DNN+LEAR             0.1785        0.8215
+24     BE  Combo adaptatif DNN+LEAR             0.1442        0.8558
+25     BE       Combo DNN+LEAR+LGBM             0.5473        0.4527
+26     DE                     Naive             1.0000        0.0000
+27     DE            LEAR (article)             0.9993        0.0007
+28     DE               LEAR (nous)             1.0000        0.0000
+29     DE           LightGBM (nous)             1.0000        0.0000
+30     DE            Combo DNN+LEAR             0.0100        0.9900
+31     DE  Combo adaptatif DNN+LEAR             0.0058        0.9942
+32     DE       Combo DNN+LEAR+LGBM             0.9202        0.0798

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données brutes téléchargées (environ 6,6 Go) : se reconstruisent avec src/download_all.py puis src/build_all.py
+data/raw/
+# Séries energy-charts : seules celles utilisées par les modèles sont versionnées
+data/ec/*
+!data/ec/spot_de.csv
+!data/ec/spot_fr.csv
+!data/ec/price_dayahead.csv
+!data/ec/available_de.csv
+!data/ec/filling_level.csv
+!data/ec/country_fr.csv
+!data/ec/country_nl.csv
+!data/ec/country_be.csv
+!data/ec/country_de.csv
+!data/ec/country_es.csv
+
+# Fichiers de prévisions (environ 800 Mo) : se recalculent avec src/epf.py ; les métriques et tableaux restent versionnés
+results/BE_*.csv
+results/DE_*.csv
+results/FR_*.csv
+results/NP_*.csv
+results/PJM_*.csv
+results/unclipped/
+results/smoke/
+results/protocol/DE_recent_*.csv
+results/protocol/FR_recent_*.csv
+
+# Journaux de calcul
+logs/
+
+# Fichiers temporaires Office
+~$*
+
+# Clés personnelles API ENTSO-E et AGSI (ne jamais versionner)
+transparency_key.txt
+agsi_key*.txt

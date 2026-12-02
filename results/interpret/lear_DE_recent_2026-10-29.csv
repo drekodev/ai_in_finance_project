@@ -1,0 +1,14 @@
+,hausse_MAE_EUR,part_importance_pct,n_retenues_pct
+"éolien et solaire prévus (total J, J-1, J-7 ; éolien seul J)",10.905,34.128,5.078
+"prix passés (J-1, J-2, J-3, J-7)",6.085,19.043,5.512
+ch_price,5.569,17.427,11.458
+gb_price,3.88,12.142,12.833
+reserves,1.784,5.582,12.674
+"charge prévue (J, J-1, J-7)",1.717,5.374,4.34
+neighbors,1.19,3.725,3.19
+fc_neighbors,0.43,1.347,2.662
+fc_neighbors2,0.236,0.738,3.819
+ttf,0.158,0.495,33.333
+krbn,-0.0,0.0,4.167
+calendar,0.0,0.0,0.0
+tempo,0.0,0.0,0.0

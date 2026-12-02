@@ -1,0 +1,52 @@
+{
+ "market": "FR_recent",
+ "end": "2026-10-29",
+ "clip": "c0.5",
+ "kept": [
+  "avail+nuke",
+  "fc_neighbors",
+  "split_res",
+  "outages",
+  "outages_tx",
+  "flowbased",
+  "ch_price",
+  "gb_price",
+  "school",
+  "tso_err",
+  "reserves",
+  "eua_auction"
+ ],
+ "swap": "neighbors+the+eua",
+ "selected": "neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+ "final_lear": "lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+ "tree": "gbmsq_slow+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+ "final_combo": {
+  "dnn": "dnn+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+  "lear": "lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+  "window": 56
+ },
+ "current_combo": {
+  "dnn": "dnn",
+  "lear": "lear+all",
+  "window": 14
+ },
+ "base_combo": {
+  "dnn": "dnn",
+  "lear": "lear",
+  "window": 7
+ },
+ "trio_combo": {
+  "models": [
+   "lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+   "dnn+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction",
+   "gbmsq_slow+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction"
+  ],
+  "window": 7
+ },
+ "final_model": "trio",
+ "val_mae": {
+  "lear": 12.1097,
+  "paire": 11.7734,
+  "trio": 11.565
+ }
+}

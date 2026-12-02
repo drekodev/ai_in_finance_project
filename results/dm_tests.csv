@@ -1,0 +1,34 @@
+market,model,p_better_than_DNN,p_DNN_better
+NP,Naive,1.0,0.0
+NP,LEAR (article),0.9859,0.0141
+NP,LightGBM (nous),1.0,0.0
+NP,Combo DNN+LEAR,0.0001,0.9999
+NP,Combo adaptatif DNN+LEAR,0.0,1.0
+NP,Combo DNN+LEAR+LGBM,1.0,0.0
+PJM,Naive,1.0,0.0
+PJM,LEAR (article),0.9998,0.0002
+PJM,LightGBM (nous),1.0,0.0
+PJM,Combo DNN+LEAR,0.0116,0.9884
+PJM,Combo adaptatif DNN+LEAR,0.0058,0.9942
+PJM,Combo DNN+LEAR+LGBM,0.012,0.988
+FR,Naive,1.0,0.0
+FR,LEAR (article),0.9802,0.0198
+FR,LEAR-X voisin (nous),1.0,0.0
+FR,LightGBM (nous),1.0,0.0
+FR,Combo DNN+LEAR,0.0031,0.9969
+FR,Combo adaptatif DNN+LEAR,0.0027,0.9973
+FR,Combo DNN+LEAR+LGBM,0.4333,0.5667
+BE,Naive,1.0,0.0
+BE,LEAR (article),1.0,0.0
+BE,LEAR-X voisin (nous),,
+BE,LightGBM (nous),1.0,0.0
+BE,Combo DNN+LEAR,0.1785,0.8215
+BE,Combo adaptatif DNN+LEAR,0.1442,0.8558
+BE,Combo DNN+LEAR+LGBM,0.5473,0.4527
+DE,Naive,1.0,0.0
+DE,LEAR (article),0.9993,0.0007
+DE,LEAR (nous),1.0,0.0
+DE,LightGBM (nous),1.0,0.0
+DE,Combo DNN+LEAR,0.01,0.99
+DE,Combo adaptatif DNN+LEAR,0.0058,0.9942
+DE,Combo DNN+LEAR+LGBM,0.9202,0.0798

@@ -1,0 +1,42 @@
+market,end,model,p_vs_lear,p_vs_combo_actuelle,p_vs_lear_holm,p_vs_combo_actuelle_holm
+DE_recent,2023-06-30,dnn,0.4667202201304703,1.0,0.4667202201304703,1.0
+DE_recent,2023-06-30,lear,,1.0,,1.0
+DE_recent,2023-06-30,gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price,0.0002243907454447,0.9468038085292984,0.0008975629817788,1.0
+DE_recent,2023-06-30,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price,5.440092820663267e-15,0.0986907299083881,3.808064974464287e-14,0.7895258392671048
+DE_recent,2023-06-30,dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price,7.810553870335468e-09,0.4791691567251444,3.905276935167734e-08,1.0
+DE_recent,2023-06-30,gbmsq_deep+all+fc_neighbors+fc_neighbors2+ch_price+gb_price,0.0361763814704739,0.9990553471481894,0.0723527629409478,1.0
+DE_recent,2023-06-30,lear+all,0.0004102791229925,0.9999999999966056,0.0012308373689775,1.0
+DE_recent,2023-06-30,base_combo: dnn + lear (fenêtre 28),1.0664802374549254e-12,0.9999999999320072,6.398881424729552e-12,1.0
+DE_recent,2023-06-30,current_combo: dnn + lear+all (fenêtre 7),0.0,,0.0,
+DE_recent,2023-06-30,final_combo: gbmsq_deep+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price (fenêtre 7),0.0,6.636174620933133e-07,0.0,5.97255715883982e-06
+DE_recent,2023-06-30,trio_combo: lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price (fenêtre 14),0.0,0.0,0.0,0.0
+DE_recent,2026-10-29,dnn,0.9897188003027946,0.999999999999992,0.9897188003027946,1.0
+DE_recent,2026-10-29,lear,,0.9999999998612672,,1.0
+DE_recent,2026-10-29,dnn+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo,1.2212453270876722e-15,8.296630407689243e-06,6.106226635438361e-15,4.1483152038446214e-05
+DE_recent,2026-10-29,gbmsq_slow+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo,0.0,7.046200423133088e-08,0.0,4.227720253879853e-07
+DE_recent,2026-10-29,lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo,0.0,7.60816964984201e-11,0.0,5.325718754889407e-10
+DE_recent,2026-10-29,lear+all,0.0036284680168541,0.9999947941030304,0.0072569360337082,1.0
+DE_recent,2026-10-29,base_combo: dnn + lear (fenêtre 28),9.722620698648932e-06,0.9999809425068452,2.9167862095946795e-05,1.0
+DE_recent,2026-10-29,current_combo: dnn + lear+all (fenêtre 14),1.3873269200104232e-10,,5.549307680041693e-10,
+DE_recent,2026-10-29,final_combo: dnn+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo + lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo (fenêtre 14),0.0,0.0,0.0,0.0
+DE_recent,2026-10-29,trio_combo: lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo + dnn+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo + gbmsq_slow+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo (fenêtre 7),0.0,0.0,0.0,0.0
+FR_recent,2023-06-30,gbmsq_slow+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price,0.0149669212817247,0.1345319627651673,0.0598676851268988,0.6726598138258365
+FR_recent,2023-06-30,dnn,0.9999999999678604,1.0,0.9999999999678604,1.0
+FR_recent,2023-06-30,lear,,0.9965338877630616,,1.0
+FR_recent,2023-06-30,dnn+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price,0.002685852318886,0.0457203845555387,0.016115113913316,0.2743223073332322
+FR_recent,2023-06-30,lear+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price,0.0,0.0,0.0,0.0
+FR_recent,2023-06-30,lear+all,0.1723875812923017,0.9820404477806954,0.3447751625846034,1.0
+FR_recent,2023-06-30,base_combo: dnn + lear (fenêtre 28),0.1013417561021345,0.9991342422979196,0.30402526830640353,1.0
+FR_recent,2023-06-30,current_combo: dnn + lear+all (fenêtre 14),0.0034661122369384,,0.017330561184692,
+FR_recent,2023-06-30,final_combo: dnn+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price + lear+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price (fenêtre 14),0.0,0.0,0.0,0.0
+FR_recent,2023-06-30,trio_combo: lear+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price (fenêtre 14),0.0,0.0,0.0,0.0
+FR_recent,2026-10-29,dnn,0.9845885341599312,1.0,0.9845885341599312,1.0
+FR_recent,2026-10-29,lear,,0.999999999480449,,1.0
+FR_recent,2026-10-29,lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction,1.1207704586624345e-07,0.0069913159897093,5.603852293312173e-07,0.041947895938255805
+FR_recent,2026-10-29,gbmsq_slow+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction,1.698134212579916e-06,0.008226326652987,5.094402637739748e-06,0.041947895938255805
+FR_recent,2026-10-29,dnn+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction,3.372726582462349e-07,0.0038703833917023,1.3490906329849397e-06,0.0270926837419161
+FR_recent,2026-10-29,lear+all,0.0801016152432256,0.9999999289660506,0.1602032304864512,1.0
+FR_recent,2026-10-29,base_combo: dnn + lear (fenêtre 7),2.1391203808285297e-08,0.998935933765218,1.2834722284971178e-07,1.0
+FR_recent,2026-10-29,current_combo: dnn + lear+all (fenêtre 14),5.19550957811532e-10,,3.6368567046807243e-09,
+FR_recent,2026-10-29,final_combo: dnn+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction + lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction (fenêtre 56),0.0,2.5379698342931084e-13,0.0,2.0303758674344867e-12
+FR_recent,2026-10-29,trio_combo: lear+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction + dnn+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction + gbmsq_slow+neighbors+the+eua+avail+nuke+fc_neighbors+split_res+outages+outages_tx+flowbased+ch_price+gb_price+school+tso_err+reserves+eua_auction (fenêtre 7),0.0,0.0,0.0,0.0

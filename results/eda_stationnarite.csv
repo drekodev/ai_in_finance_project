@@ -1,0 +1,5 @@
+marché,période,ADF_stat,ADF_seuil_5pct,ADF_p,KPSS_niveau_stat,KPSS_niveau_seuil_5pct,KPSS_niveau_p,KPSS_tendance_stat,KPSS_tendance_seuil_5pct,KPSS_tendance_p
+Allemagne,2018-2026,-5.1,-2.863,0.0,1.437,0.463,0.01,0.849,0.146,0.01
+Allemagne,07/2023-2026,-6.307,-2.864,0.0,1.961,0.463,0.01,0.331,0.146,0.01
+France,2018-2026,-4.451,-2.863,0.0,1.003,0.463,0.01,0.965,0.146,0.01
+France,07/2023-2026,-4.925,-2.864,0.0,0.566,0.463,0.027,0.398,0.146,0.01

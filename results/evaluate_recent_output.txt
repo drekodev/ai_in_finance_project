@@ -1,0 +1,62 @@
+       market                     test                            model     MAE   rMAE    RMSE  gain_vs_naive_pct
+0   DE_recent  2021-07-03 - 2023-06-30                            Naive  49.478  0.774  74.098              0.000
+1   DE_recent  2021-07-03 - 2023-06-30                      LEAR (nous)  25.349  0.397  37.431             48.768
+2   DE_recent  2021-07-03 - 2023-06-30                   DNN-MLP (nous)  25.213  0.394  35.899             49.042
+3   DE_recent  2021-07-03 - 2023-06-30                   LEAR + gaz/CO2  24.798  0.388  36.392             49.881
+4   DE_recent  2021-07-03 - 2023-06-30              LEAR + prix voisins  24.584  0.385  36.110             50.314
+5   DE_recent  2021-07-03 - 2023-06-30                      LEAR + tout  24.421  0.382  35.913             50.643
+6   DE_recent  2021-07-03 - 2023-06-30                   Combo DNN+LEAR  23.351  0.365  33.721             52.806
+7   DE_recent  2021-07-03 - 2023-06-30         Combo adaptatif DNN+LEAR  23.283  0.364  33.636             52.944
+8   DE_recent  2021-07-03 - 2023-06-30  Combo adaptatif DNN+(LEAR+tout)  22.330  0.349  32.252             54.870
+9   DE_recent  2024-11-01 - 2026-10-29                            Naive  32.160  0.842  51.180              0.000
+10  DE_recent  2024-11-01 - 2026-10-29                      LEAR (nous)  15.130  0.396  28.183             52.954
+11  DE_recent  2024-11-01 - 2026-10-29                   DNN-MLP (nous)  15.699  0.411  29.982             51.185
+12  DE_recent  2024-11-01 - 2026-10-29                   LEAR + gaz/CO2  14.983  0.392  28.317             53.412
+13  DE_recent  2024-11-01 - 2026-10-29              LEAR + prix voisins  14.931  0.391  27.785             53.575
+14  DE_recent  2024-11-01 - 2026-10-29                      LEAR + tout  14.851  0.389  27.863             53.823
+15  DE_recent  2024-11-01 - 2026-10-29                   Combo DNN+LEAR  14.520  0.380  27.944             54.853
+16  DE_recent  2024-11-01 - 2026-10-29         Combo adaptatif DNN+LEAR  14.490  0.379  27.789             54.946
+17  DE_recent  2024-11-01 - 2026-10-29  Combo adaptatif DNN+(LEAR+tout)  14.244  0.373  27.487             55.709
+       market                     test                            model                       ref  p_better_than_ref
+0   DE_recent  2021-07-03 - 2023-06-30                      LEAR (nous)            DNN-MLP (nous)             0.6070
+1   DE_recent  2021-07-03 - 2023-06-30                      LEAR (nous)  Combo adaptatif DNN+LEAR             1.0000
+2   DE_recent  2021-07-03 - 2023-06-30                   DNN-MLP (nous)               LEAR (nous)             0.3930
+3   DE_recent  2021-07-03 - 2023-06-30                   DNN-MLP (nous)  Combo adaptatif DNN+LEAR             1.0000
+4   DE_recent  2021-07-03 - 2023-06-30                   LEAR + gaz/CO2            DNN-MLP (nous)             0.2077
+5   DE_recent  2021-07-03 - 2023-06-30                   LEAR + gaz/CO2               LEAR (nous)             0.0003
+6   DE_recent  2021-07-03 - 2023-06-30                   LEAR + gaz/CO2  Combo adaptatif DNN+LEAR             1.0000
+7   DE_recent  2021-07-03 - 2023-06-30              LEAR + prix voisins            DNN-MLP (nous)             0.1163
+8   DE_recent  2021-07-03 - 2023-06-30              LEAR + prix voisins               LEAR (nous)             0.0020
+9   DE_recent  2021-07-03 - 2023-06-30              LEAR + prix voisins  Combo adaptatif DNN+LEAR             0.9998
+10  DE_recent  2021-07-03 - 2023-06-30                      LEAR + tout            DNN-MLP (nous)             0.0667
+11  DE_recent  2021-07-03 - 2023-06-30                      LEAR + tout               LEAR (nous)             0.0004
+12  DE_recent  2021-07-03 - 2023-06-30                      LEAR + tout  Combo adaptatif DNN+LEAR             0.9989
+13  DE_recent  2021-07-03 - 2023-06-30                   Combo DNN+LEAR            DNN-MLP (nous)             0.0000
+14  DE_recent  2021-07-03 - 2023-06-30                   Combo DNN+LEAR               LEAR (nous)             0.0000
+15  DE_recent  2021-07-03 - 2023-06-30                   Combo DNN+LEAR  Combo adaptatif DNN+LEAR             0.9988
+16  DE_recent  2021-07-03 - 2023-06-30         Combo adaptatif DNN+LEAR            DNN-MLP (nous)             0.0000
+17  DE_recent  2021-07-03 - 2023-06-30         Combo adaptatif DNN+LEAR               LEAR (nous)             0.0000
+18  DE_recent  2021-07-03 - 2023-06-30  Combo adaptatif DNN+(LEAR+tout)            DNN-MLP (nous)             0.0000
+19  DE_recent  2021-07-03 - 2023-06-30  Combo adaptatif DNN+(LEAR+tout)               LEAR (nous)             0.0000
+20  DE_recent  2021-07-03 - 2023-06-30  Combo adaptatif DNN+(LEAR+tout)  Combo adaptatif DNN+LEAR             0.0000
+21  DE_recent  2024-11-01 - 2026-10-29                      LEAR (nous)            DNN-MLP (nous)             0.0179
+22  DE_recent  2024-11-01 - 2026-10-29                      LEAR (nous)  Combo adaptatif DNN+LEAR             1.0000
+23  DE_recent  2024-11-01 - 2026-10-29                   DNN-MLP (nous)               LEAR (nous)             0.9821
+24  DE_recent  2024-11-01 - 2026-10-29                   DNN-MLP (nous)  Combo adaptatif DNN+LEAR             1.0000
+25  DE_recent  2024-11-01 - 2026-10-29                   LEAR + gaz/CO2            DNN-MLP (nous)             0.0041
+26  DE_recent  2024-11-01 - 2026-10-29                   LEAR + gaz/CO2               LEAR (nous)             0.0022
+27  DE_recent  2024-11-01 - 2026-10-29                   LEAR + gaz/CO2  Combo adaptatif DNN+LEAR             0.9999
+28  DE_recent  2024-11-01 - 2026-10-29              LEAR + prix voisins            DNN-MLP (nous)             0.0051
+29  DE_recent  2024-11-01 - 2026-10-29              LEAR + prix voisins               LEAR (nous)             0.0200
+30  DE_recent  2024-11-01 - 2026-10-29              LEAR + prix voisins  Combo adaptatif DNN+LEAR             0.9961
+31  DE_recent  2024-11-01 - 2026-10-29                      LEAR + tout            DNN-MLP (nous)             0.0021
+32  DE_recent  2024-11-01 - 2026-10-29                      LEAR + tout               LEAR (nous)             0.0026
+33  DE_recent  2024-11-01 - 2026-10-29                      LEAR + tout  Combo adaptatif DNN+LEAR             0.9857
+34  DE_recent  2024-11-01 - 2026-10-29                   Combo DNN+LEAR            DNN-MLP (nous)             0.0000
+35  DE_recent  2024-11-01 - 2026-10-29                   Combo DNN+LEAR               LEAR (nous)             0.0000
+36  DE_recent  2024-11-01 - 2026-10-29                   Combo DNN+LEAR  Combo adaptatif DNN+LEAR             0.9746
+37  DE_recent  2024-11-01 - 2026-10-29         Combo adaptatif DNN+LEAR            DNN-MLP (nous)             0.0000
+38  DE_recent  2024-11-01 - 2026-10-29         Combo adaptatif DNN+LEAR               LEAR (nous)             0.0000
+39  DE_recent  2024-11-01 - 2026-10-29  Combo adaptatif DNN+(LEAR+tout)            DNN-MLP (nous)             0.0000
+40  DE_recent  2024-11-01 - 2026-10-29  Combo adaptatif DNN+(LEAR+tout)               LEAR (nous)             0.0000
+41  DE_recent  2024-11-01 - 2026-10-29  Combo adaptatif DNN+(LEAR+tout)  Combo adaptatif DNN+LEAR             0.0000

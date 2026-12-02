@@ -1,0 +1,19 @@
+,hausse_MAE_EUR,part_importance_pct,n_retenues_pct
+"prix passés (J-1, J-2, J-3, J-7)",16.552,41.673,9.592
+ch_price,8.133,20.476,14.931
+gb_price,5.411,13.623,15.667
+"éolien et solaire prévus (total J, J-1, J-7 ; éolien seul J)",3.648,9.184,6.684
+outages,2.242,5.644,29.167
+fc_neighbors,1.635,4.117,5.305
+"charge prévue (J, J-1, J-7)",1.237,3.114,3.993
+reserves,0.314,0.791,10.359
+neighbors,0.163,0.409,3.016
+flowbased,0.154,0.388,4.424
+avail,0.041,0.103,41.667
+school,0.04,0.101,41.667
+eua_auction,0.038,0.097,31.25
+outages_tx,0.034,0.086,26.667
+the,0.034,0.085,25.0
+nuke,0.033,0.083,29.167
+tso_err,0.01,0.025,36.111
+eua,-0.021,0.0,41.667

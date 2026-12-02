@@ -1,0 +1,13 @@
+groupe,moyenne_abs_shap,part_importance_pct
+ch_price,0.483,43.245
+"prix passés (J-1, J-2, J-3, J-7)",0.245,21.966
+fc_neighbors,0.098,8.754
+"éolien et solaire prévus (total J, J-1, J-7 ; éolien seul J)",0.084,7.55
+neighbors,0.058,5.23
+"charge prévue (J, J-1, J-7)",0.052,4.684
+heure,0.05,4.511
+gb_price,0.02,1.822
+fc_neighbors2,0.017,1.519
+krbn,0.006,0.513
+jour de semaine,0.001,0.11
+ttf,0.001,0.095

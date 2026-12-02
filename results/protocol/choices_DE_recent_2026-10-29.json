@@ -1,0 +1,48 @@
+{
+ "market": "DE_recent",
+ "end": "2026-10-29",
+ "clip": "c0.5",
+ "kept": [
+  "calendar",
+  "fc_neighbors",
+  "split_res",
+  "fc_neighbors2",
+  "ch_price",
+  "gb_price",
+  "reserves",
+  "tempo"
+ ],
+ "swap": null,
+ "selected": "all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+ "final_lear": "lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+ "tree": "gbmsq_slow+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+ "final_combo": {
+  "dnn": "dnn+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+  "lear": "lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+  "window": 14
+ },
+ "current_combo": {
+  "dnn": "dnn",
+  "lear": "lear+all",
+  "window": 14
+ },
+ "base_combo": {
+  "dnn": "dnn",
+  "lear": "lear",
+  "window": 28
+ },
+ "trio_combo": {
+  "models": [
+   "lear+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+   "dnn+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo",
+   "gbmsq_slow+all+calendar+fc_neighbors+split_res+fc_neighbors2+ch_price+gb_price+reserves+tempo"
+  ],
+  "window": 7
+ },
+ "final_model": "trio",
+ "val_mae": {
+  "lear": 9.9707,
+  "paire": 9.2798,
+  "trio": 9.0778
+ }
+}

@@ -1,0 +1,43 @@
+market,test,model,ref,p_better_than_ref
+DE_recent,2021-07-03 - 2023-06-30,LEAR (nous),DNN-MLP (nous),0.607
+DE_recent,2021-07-03 - 2023-06-30,LEAR (nous),Combo adaptatif DNN+LEAR,1.0
+DE_recent,2021-07-03 - 2023-06-30,DNN-MLP (nous),LEAR (nous),0.393
+DE_recent,2021-07-03 - 2023-06-30,DNN-MLP (nous),Combo adaptatif DNN+LEAR,1.0
+DE_recent,2021-07-03 - 2023-06-30,LEAR + gaz/CO2,DNN-MLP (nous),0.2077
+DE_recent,2021-07-03 - 2023-06-30,LEAR + gaz/CO2,LEAR (nous),0.0003
+DE_recent,2021-07-03 - 2023-06-30,LEAR + gaz/CO2,Combo adaptatif DNN+LEAR,1.0
+DE_recent,2021-07-03 - 2023-06-30,LEAR + prix voisins,DNN-MLP (nous),0.1163
+DE_recent,2021-07-03 - 2023-06-30,LEAR + prix voisins,LEAR (nous),0.002
+DE_recent,2021-07-03 - 2023-06-30,LEAR + prix voisins,Combo adaptatif DNN+LEAR,0.9998
+DE_recent,2021-07-03 - 2023-06-30,LEAR + tout,DNN-MLP (nous),0.0667
+DE_recent,2021-07-03 - 2023-06-30,LEAR + tout,LEAR (nous),0.0004
+DE_recent,2021-07-03 - 2023-06-30,LEAR + tout,Combo adaptatif DNN+LEAR,0.9989
+DE_recent,2021-07-03 - 2023-06-30,Combo DNN+LEAR,DNN-MLP (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo DNN+LEAR,LEAR (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo DNN+LEAR,Combo adaptatif DNN+LEAR,0.9988
+DE_recent,2021-07-03 - 2023-06-30,Combo adaptatif DNN+LEAR,DNN-MLP (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo adaptatif DNN+LEAR,LEAR (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo adaptatif DNN+(LEAR+tout),DNN-MLP (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo adaptatif DNN+(LEAR+tout),LEAR (nous),0.0
+DE_recent,2021-07-03 - 2023-06-30,Combo adaptatif DNN+(LEAR+tout),Combo adaptatif DNN+LEAR,0.0
+DE_recent,2024-11-01 - 2026-10-29,LEAR (nous),DNN-MLP (nous),0.0179
+DE_recent,2024-11-01 - 2026-10-29,LEAR (nous),Combo adaptatif DNN+LEAR,1.0
+DE_recent,2024-11-01 - 2026-10-29,DNN-MLP (nous),LEAR (nous),0.9821
+DE_recent,2024-11-01 - 2026-10-29,DNN-MLP (nous),Combo adaptatif DNN+LEAR,1.0
+DE_recent,2024-11-01 - 2026-10-29,LEAR + gaz/CO2,DNN-MLP (nous),0.0041
+DE_recent,2024-11-01 - 2026-10-29,LEAR + gaz/CO2,LEAR (nous),0.0022
+DE_recent,2024-11-01 - 2026-10-29,LEAR + gaz/CO2,Combo adaptatif DNN+LEAR,0.9999
+DE_recent,2024-11-01 - 2026-10-29,LEAR + prix voisins,DNN-MLP (nous),0.0051
+DE_recent,2024-11-01 - 2026-10-29,LEAR + prix voisins,LEAR (nous),0.02
+DE_recent,2024-11-01 - 2026-10-29,LEAR + prix voisins,Combo adaptatif DNN+LEAR,0.9961
+DE_recent,2024-11-01 - 2026-10-29,LEAR + tout,DNN-MLP (nous),0.0021
+DE_recent,2024-11-01 - 2026-10-29,LEAR + tout,LEAR (nous),0.0026
+DE_recent,2024-11-01 - 2026-10-29,LEAR + tout,Combo adaptatif DNN+LEAR,0.9857
+DE_recent,2024-11-01 - 2026-10-29,Combo DNN+LEAR,DNN-MLP (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo DNN+LEAR,LEAR (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo DNN+LEAR,Combo adaptatif DNN+LEAR,0.9746
+DE_recent,2024-11-01 - 2026-10-29,Combo adaptatif DNN+LEAR,DNN-MLP (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo adaptatif DNN+LEAR,LEAR (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo adaptatif DNN+(LEAR+tout),DNN-MLP (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo adaptatif DNN+(LEAR+tout),LEAR (nous),0.0
+DE_recent,2024-11-01 - 2026-10-29,Combo adaptatif DNN+(LEAR+tout),Combo adaptatif DNN+LEAR,0.0

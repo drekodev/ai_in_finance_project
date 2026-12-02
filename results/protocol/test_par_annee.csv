@@ -1,0 +1,169 @@
+market,annee_test,role,MAE
+DE_recent,2024-11 -> 2025-10,Naïf J-1,28.939878949175828
+DE_recent,2024-11 -> 2025-10,Naïf J-7,36.92651499542125
+DE_recent,2024-11 -> 2025-10,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",30.74590659340659
+DE_recent,2024-11 -> 2025-10,"Moyenne (J-1, J-7)",28.06242974473443
+DE_recent,2024-11 -> 2025-10,Moyenne des 7 derniers jours,30.599985078165883
+DE_recent,2024-11 -> 2025-10,"Médiane J-7, J-14, J-21, J-28",29.995167124542125
+DE_recent,2024-11 -> 2025-10,J-7 + dérive du niveau (J-1 - J-8),37.12935494410104
+DE_recent,2024-11 -> 2025-10,J-7 x évolution du gaz TTF,37.039696635457965
+DE_recent,2024-11 -> 2025-10,Régression AR horaire (364 j),25.56148621450819
+DE_recent,2024-11 -> 2025-10,LEAR de base,14.013461631800284
+DE_recent,2024-11 -> 2025-10,LEAR + tout,14.032090044620235
+DE_recent,2024-11 -> 2025-10,LEAR final,12.52743084784716
+DE_recent,2024-11 -> 2025-10,DNN de base,14.597058962978407
+DE_recent,2024-11 -> 2025-10,Combinaison de base (DNN + LEAR),13.489556092871918
+DE_recent,2024-11 -> 2025-10,Combinaison actuelle (DNN + LEAR + tout),13.39988088487769
+DE_recent,2024-11 -> 2025-10,Combinaison finale (paire),11.813933019859247
+DE_recent,2024-11 -> 2025-10,Combinaison à trois,11.413089075721041
+DE_recent,2024-11 -> 2025-10,Partenaire non linéaire de la paire finale,12.712687223055829
+DE_recent,2024-11 -> 2025-10,DNN du trio,12.712687223055829
+DE_recent,2024-11 -> 2025-10,Modèle d'arbres du trio,12.299985755805785
+DE_recent,2024-11 -> 2025-10,Modèle final,11.413089075721041
+DE_recent,2025-10 -> 2026-10,Naïf J-1,31.56483201694139
+DE_recent,2025-10 -> 2026-10,Naïf J-7,39.49313100961538
+DE_recent,2025-10 -> 2026-10,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",33.57473385989011
+DE_recent,2025-10 -> 2026-10,"Moyenne (J-1, J-7)",30.297213541666668
+DE_recent,2025-10 -> 2026-10,Moyenne des 7 derniers jours,32.331926102171636
+DE_recent,2025-10 -> 2026-10,"Médiane J-7, J-14, J-21, J-28",32.549725131639185
+DE_recent,2025-10 -> 2026-10,J-7 + dérive du niveau (J-1 - J-8),41.03218986092033
+DE_recent,2025-10 -> 2026-10,J-7 x évolution du gaz TTF,39.40734088785215
+DE_recent,2025-10 -> 2026-10,Régression AR horaire (364 j),27.686076023483693
+DE_recent,2025-10 -> 2026-10,LEAR de base,16.022561146580095
+DE_recent,2025-10 -> 2026-10,LEAR + tout,15.488236579226129
+DE_recent,2025-10 -> 2026-10,LEAR final,13.383760520336706
+DE_recent,2025-10 -> 2026-10,DNN de base,16.80103095281214
+DE_recent,2025-10 -> 2026-10,Combinaison de base (DNN + LEAR),15.377879468101437
+DE_recent,2025-10 -> 2026-10,Combinaison actuelle (DNN + LEAR + tout),14.990096076980537
+DE_recent,2025-10 -> 2026-10,Combinaison finale (paire),12.522149280295789
+DE_recent,2025-10 -> 2026-10,Combinaison à trois,12.336576567986747
+DE_recent,2025-10 -> 2026-10,Partenaire non linéaire de la paire finale,13.794116056956621
+DE_recent,2025-10 -> 2026-10,DNN du trio,13.794116056956621
+DE_recent,2025-10 -> 2026-10,Modèle d'arbres du trio,13.96502509615728
+DE_recent,2025-10 -> 2026-10,Modèle final,12.336576567986747
+DE_recent,2021-07 -> 2022-07,Naïf J-1,45.38326465201465
+DE_recent,2021-07 -> 2022-07,Naïf J-7,61.569325778388276
+DE_recent,2021-07 -> 2022-07,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",47.60260645604396
+DE_recent,2021-07 -> 2022-07,"Moyenne (J-1, J-7)",44.85774439102564
+DE_recent,2021-07 -> 2022-07,Moyenne des 7 derniers jours,49.30826792255363
+DE_recent,2021-07 -> 2022-07,"Médiane J-7, J-14, J-21, J-28",55.988891369047614
+DE_recent,2021-07 -> 2022-07,J-7 + dérive du niveau (J-1 - J-8),53.25680889423077
+DE_recent,2021-07 -> 2022-07,J-7 x évolution du gaz TTF,56.50860884812001
+DE_recent,2021-07 -> 2022-07,Régression AR horaire (364 j),38.64727112262328
+DE_recent,2021-07 -> 2022-07,LEAR de base,23.919269901872344
+DE_recent,2021-07 -> 2022-07,LEAR + tout,23.101877535690196
+DE_recent,2021-07 -> 2022-07,LEAR final,21.24666499539655
+DE_recent,2021-07 -> 2022-07,DNN de base,24.73795738607674
+DE_recent,2021-07 -> 2022-07,Combinaison de base (DNN + LEAR),22.666508603871815
+DE_recent,2021-07 -> 2022-07,Combinaison actuelle (DNN + LEAR + tout),21.858894602371358
+DE_recent,2021-07 -> 2022-07,Combinaison finale (paire),21.08317557916522
+DE_recent,2021-07 -> 2022-07,Combinaison à trois,19.46906430104751
+DE_recent,2021-07 -> 2022-07,Partenaire non linéaire de la paire finale,25.061980916182343
+DE_recent,2021-07 -> 2022-07,DNN du trio,22.169155209981774
+DE_recent,2021-07 -> 2022-07,Modèle d'arbres du trio,24.19851602355997
+DE_recent,2021-07 -> 2022-07,Modèle final,19.46906430104751
+DE_recent,2022-07 -> 2023-06,Naïf J-1,46.241812042124536
+DE_recent,2022-07 -> 2023-06,Naïf J-7,66.28924793956043
+DE_recent,2022-07 -> 2023-06,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",51.3542445054945
+DE_recent,2022-07 -> 2023-06,"Moyenne (J-1, J-7)",46.638162774725274
+DE_recent,2022-07 -> 2023-06,Moyenne des 7 derniers jours,51.982840626635266
+DE_recent,2022-07 -> 2023-06,"Médiane J-7, J-14, J-21, J-28",76.01762362637362
+DE_recent,2022-07 -> 2023-06,J-7 + dérive du niveau (J-1 - J-8),54.009357734279604
+DE_recent,2022-07 -> 2023-06,J-7 x évolution du gaz TTF,58.22925502290974
+DE_recent,2022-07 -> 2023-06,Régression AR horaire (364 j),40.90337155745334
+DE_recent,2022-07 -> 2023-06,LEAR de base,26.589926402361186
+DE_recent,2022-07 -> 2023-06,LEAR + tout,25.586015558244966
+DE_recent,2022-07 -> 2023-06,LEAR final,22.436338912572896
+DE_recent,2022-07 -> 2023-06,DNN de base,25.687991665165246
+DE_recent,2022-07 -> 2023-06,Combinaison de base (DNN + LEAR),23.815334317593777
+DE_recent,2022-07 -> 2023-06,Combinaison actuelle (DNN + LEAR + tout),22.78731440547633
+DE_recent,2022-07 -> 2023-06,Combinaison finale (paire),19.85564062515092
+DE_recent,2022-07 -> 2023-06,Combinaison à trois,18.70477811931265
+DE_recent,2022-07 -> 2023-06,Partenaire non linéaire de la paire finale,23.331564747939712
+DE_recent,2022-07 -> 2023-06,DNN du trio,22.436867721972092
+DE_recent,2022-07 -> 2023-06,Modèle d'arbres du trio,22.28763684937777
+DE_recent,2022-07 -> 2023-06,Modèle final,18.70477811931265
+FR_recent,2024-11 -> 2025-10,Naïf J-1,21.4565676510989
+FR_recent,2024-11 -> 2025-10,Naïf J-7,32.44006152701465
+FR_recent,2024-11 -> 2025-10,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",25.49961166437729
+FR_recent,2024-11 -> 2025-10,"Moyenne (J-1, J-7)",22.65025168841575
+FR_recent,2024-11 -> 2025-10,Moyenne des 7 derniers jours,25.612466190803246
+FR_recent,2024-11 -> 2025-10,"Médiane J-7, J-14, J-21, J-28",28.745588799221615
+FR_recent,2024-11 -> 2025-10,J-7 + dérive du niveau (J-1 - J-8),26.75769490708944
+FR_recent,2024-11 -> 2025-10,J-7 x évolution du gaz TTF,32.056110554244896
+FR_recent,2024-11 -> 2025-10,Régression AR horaire (364 j),19.29093500471432
+FR_recent,2024-11 -> 2025-10,LEAR de base,14.191591561094086
+FR_recent,2024-11 -> 2025-10,LEAR + tout,14.410092045172284
+FR_recent,2024-11 -> 2025-10,LEAR final,13.721075911758788
+FR_recent,2024-11 -> 2025-10,DNN de base,14.861336834228336
+FR_recent,2024-11 -> 2025-10,Combinaison de base (DNN + LEAR),13.883643503785098
+FR_recent,2024-11 -> 2025-10,Combinaison actuelle (DNN + LEAR + tout),13.858558765263755
+FR_recent,2024-11 -> 2025-10,Combinaison finale (paire),12.979977388137225
+FR_recent,2024-11 -> 2025-10,Combinaison à trois,12.720568027505555
+FR_recent,2024-11 -> 2025-10,Partenaire non linéaire de la paire finale,13.78999053192099
+FR_recent,2024-11 -> 2025-10,DNN du trio,13.78999053192099
+FR_recent,2024-11 -> 2025-10,Modèle d'arbres du trio,13.703360856711123
+FR_recent,2024-11 -> 2025-10,Modèle final,12.720568027505555
+FR_recent,2025-10 -> 2026-10,Naïf J-1,27.39027186355311
+FR_recent,2025-10 -> 2026-10,Naïf J-7,38.87014938186813
+FR_recent,2025-10 -> 2026-10,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",30.123406307234433
+FR_recent,2025-10 -> 2026-10,"Moyenne (J-1, J-7)",28.436763965201465
+FR_recent,2025-10 -> 2026-10,Moyenne des 7 derniers jours,31.11220381181319
+FR_recent,2025-10 -> 2026-10,"Médiane J-7, J-14, J-21, J-28",35.41651914491759
+FR_recent,2025-10 -> 2026-10,J-7 + dérive du niveau (J-1 - J-8),34.70737456120269
+FR_recent,2025-10 -> 2026-10,J-7 x évolution du gaz TTF,38.576218579193494
+FR_recent,2025-10 -> 2026-10,Régression AR horaire (364 j),24.80067588205408
+FR_recent,2025-10 -> 2026-10,LEAR de base,19.107531501140635
+FR_recent,2025-10 -> 2026-10,LEAR + tout,18.58316480687607
+FR_recent,2025-10 -> 2026-10,LEAR final,17.100943665903912
+FR_recent,2025-10 -> 2026-10,DNN de base,19.218966441505984
+FR_recent,2025-10 -> 2026-10,Combinaison de base (DNN + LEAR),18.415803158715498
+FR_recent,2025-10 -> 2026-10,Combinaison actuelle (DNN + LEAR + tout),18.073966609507742
+FR_recent,2025-10 -> 2026-10,Combinaison finale (paire),15.785664329582914
+FR_recent,2025-10 -> 2026-10,Combinaison à trois,15.610151959300135
+FR_recent,2025-10 -> 2026-10,Partenaire non linéaire de la paire finale,16.851002839428464
+FR_recent,2025-10 -> 2026-10,DNN du trio,16.851002839428464
+FR_recent,2025-10 -> 2026-10,Modèle d'arbres du trio,17.05428930074071
+FR_recent,2025-10 -> 2026-10,Modèle final,15.610151959300135
+FR_recent,2021-07 -> 2022-07,Naïf J-1,32.25230082417582
+FR_recent,2021-07 -> 2022-07,Naïf J-7,49.27976533882784
+FR_recent,2021-07 -> 2022-07,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",37.2643315018315
+FR_recent,2021-07 -> 2022-07,"Moyenne (J-1, J-7)",34.33000858516484
+FR_recent,2021-07 -> 2022-07,Moyenne des 7 derniers jours,38.19966983908948
+FR_recent,2021-07 -> 2022-07,"Médiane J-7, J-14, J-21, J-28",49.03095524267399
+FR_recent,2021-07 -> 2022-07,J-7 + dérive du niveau (J-1 - J-8),37.05950635302197
+FR_recent,2021-07 -> 2022-07,J-7 x évolution du gaz TTF,39.01129476494475
+FR_recent,2021-07 -> 2022-07,Régression AR horaire (364 j),28.309451349481034
+FR_recent,2021-07 -> 2022-07,LEAR de base,22.44453186782921
+FR_recent,2021-07 -> 2022-07,LEAR + tout,22.791890376149855
+FR_recent,2021-07 -> 2022-07,LEAR final,17.82371950501739
+FR_recent,2021-07 -> 2022-07,DNN de base,26.891462524015022
+FR_recent,2021-07 -> 2022-07,Combinaison de base (DNN + LEAR),23.141009686593154
+FR_recent,2021-07 -> 2022-07,Combinaison actuelle (DNN + LEAR + tout),22.938960435463123
+FR_recent,2021-07 -> 2022-07,Combinaison finale (paire),18.656585972244105
+FR_recent,2021-07 -> 2022-07,Combinaison à trois,18.038941365935173
+FR_recent,2021-07 -> 2022-07,Partenaire non linéaire de la paire finale,23.31364187910039
+FR_recent,2021-07 -> 2022-07,DNN du trio,23.31364187910039
+FR_recent,2021-07 -> 2022-07,Modèle d'arbres du trio,22.518243805624824
+FR_recent,2021-07 -> 2022-07,Modèle final,17.82371950501739
+FR_recent,2022-07 -> 2023-06,Naïf J-1,41.11067651098901
+FR_recent,2022-07 -> 2023-06,Naïf J-7,58.342969322344324
+FR_recent,2022-07 -> 2023-06,"Naïf article (J-7 lun/sam/dim, J-1 sinon)",42.810400641025645
+FR_recent,2022-07 -> 2023-06,"Moyenne (J-1, J-7)",41.10650927197802
+FR_recent,2022-07 -> 2023-06,Moyenne des 7 derniers jours,46.76892170329671
+FR_recent,2022-07 -> 2023-06,"Médiane J-7, J-14, J-21, J-28",76.23101419413919
+FR_recent,2022-07 -> 2023-06,J-7 + dérive du niveau (J-1 - J-8),43.938733020451764
+FR_recent,2022-07 -> 2023-06,J-7 x évolution du gaz TTF,49.17991441650526
+FR_recent,2022-07 -> 2023-06,Régression AR horaire (364 j),36.40431681634153
+FR_recent,2022-07 -> 2023-06,LEAR de base,27.114454772383358
+FR_recent,2022-07 -> 2023-06,LEAR + tout,26.291673835330204
+FR_recent,2022-07 -> 2023-06,LEAR final,20.259058626908327
+FR_recent,2022-07 -> 2023-06,DNN de base,27.751300781920694
+FR_recent,2022-07 -> 2023-06,Combinaison de base (DNN + LEAR),25.916284318897812
+FR_recent,2022-07 -> 2023-06,Combinaison actuelle (DNN + LEAR + tout),25.278274264064073
+FR_recent,2022-07 -> 2023-06,Combinaison finale (paire),19.886497377626068
+FR_recent,2022-07 -> 2023-06,Combinaison à trois,19.36609898601672
+FR_recent,2022-07 -> 2023-06,Partenaire non linéaire de la paire finale,23.40966953126926
+FR_recent,2022-07 -> 2023-06,DNN du trio,23.40966953126926
+FR_recent,2022-07 -> 2023-06,Modèle d'arbres du trio,24.39203873885728
+FR_recent,2022-07 -> 2023-06,Modèle final,20.259058626908327

@@ -1,0 +1,21 @@
+groupe,moyenne_abs_shap,part_importance_pct
+"prix passés (J-1, J-2, J-3, J-7)",0.473,32.777
+ch_price,0.301,20.887
+"éolien et solaire prévus (total J, J-1, J-7 ; éolien seul J)",0.169,11.715
+fc_neighbors,0.116,8.074
+gb_price,0.11,7.626
+"charge prévue (J, J-1, J-7)",0.104,7.246
+neighbors,0.042,2.923
+heure,0.041,2.865
+flowbased,0.03,2.059
+reserves,0.026,1.779
+outages,0.011,0.74
+avail,0.004,0.291
+jour de semaine,0.003,0.227
+eua,0.003,0.196
+eua_auction,0.002,0.164
+outages_tx,0.002,0.147
+nuke,0.002,0.142
+tso_err,0.001,0.075
+school,0.001,0.036
+the,0.0,0.032

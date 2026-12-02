@@ -1,0 +1,10 @@
+,MAE_val
+Naïf J-1,11.746720467032969
+Naïf J-7,13.528436355311355
+"Naïf article (J-7 lun/sam/dim, J-1 sinon)",11.84720467032967
+"Moyenne (J-1, J-7)",10.407892055860806
+Moyenne des 7 derniers jours,11.833677884615383
+"Médiane J-7, J-14, J-21, J-28",11.17066391941392
+J-7 + dérive du niveau (J-1 - J-8),13.484225427350427
+J-7 x évolution du gaz TTF,14.16148347495058
+Régression AR horaire (364 j),9.514632360071156

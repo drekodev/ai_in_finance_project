@@ -1,0 +1,44 @@
+{
+ "market": "DE_recent",
+ "end": "2023-06-30",
+ "clip": "c0.5",
+ "kept": [
+  "fc_neighbors",
+  "fc_neighbors2",
+  "ch_price",
+  "gb_price"
+ ],
+ "swap": null,
+ "selected": "all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+ "final_lear": "lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+ "tree": "gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+ "final_combo": {
+  "dnn": "gbmsq_deep+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+  "lear": "lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+  "window": 7
+ },
+ "current_combo": {
+  "dnn": "dnn",
+  "lear": "lear+all",
+  "window": 7
+ },
+ "base_combo": {
+  "dnn": "dnn",
+  "lear": "lear",
+  "window": 28
+ },
+ "trio_combo": {
+  "models": [
+   "lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+   "dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price",
+   "gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price"
+  ],
+  "window": 14
+ },
+ "final_model": "trio",
+ "val_mae": {
+  "lear": 4.7606,
+  "paire": 4.4781,
+  "trio": 4.458
+ }
+}

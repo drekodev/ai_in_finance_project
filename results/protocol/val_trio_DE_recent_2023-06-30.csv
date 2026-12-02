@@ -1,0 +1,7 @@
+window,MAE_val,models
+0,4.475059569698964,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price
+7,4.461667846977023,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price
+14,4.458010372146109,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price
+28,4.466106593189266,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price
+56,4.469289973355051,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price
+91,4.468153506344241,lear+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + dnn+all+fc_neighbors+fc_neighbors2+ch_price+gb_price + gbmsq_slow+all+fc_neighbors+fc_neighbors2+ch_price+gb_price

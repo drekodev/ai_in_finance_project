@@ -1,0 +1,19 @@
+# Python 3.14 ; versions utilisées pour les résultats
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+statsmodels==0.15.0  # tests ADF et KPSS (src/eda.py)
+joblib==1.6.0
+matplotlib==3.11.2
+requests==2.34.2
+yfinance==1.7.0
+openpyxl==3.1.5   # lecture des fichiers xlsx (src/download_signals.py)
+xlrd==2.0.2       # anciens fichiers xls EEX (2017-2019)
+# notebooks
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+# optionnel : calcul distribué
+modal==1.6.3
