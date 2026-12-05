@@ -267,4 +267,3 @@ La commande `python src/modeling/protocol.py todo <marché> <fin> <val2|test>` i
 Les données utilisées par les modèles sont déjà dans le dossier `data/`, donc il n'est pas nécessaire de les télécharger.
 Seules les données brutes (environ 6,6 Go) ne sont pas dans le dépôt. Pour tout reconstruire depuis zéro, il faut les retélécharger avec `src/data_collection/download_all.py`, puis reconstruire les fichiers de `data/` avec `src/data_collection/build_all.py`.
 Les scripts ENTSO-E et AGSI demandent une clé personnelle. Il faut placer la clé ENTSO-E dans `transparency_key.txt` à la racine, ou dans la variable `ENTSOE_KEY`, et la clé AGSI dans `agsi_key.txt` à la racine.
-Le `.gitignore` exclut ces fichiers du dépôt.
